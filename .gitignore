@@ -1,0 +1,15 @@
+data_sync/
+node_modules/
+
+# Local environment and secrets
+.env
+.env.*
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Windows
+Thumbs.db
+Desktop.ini
