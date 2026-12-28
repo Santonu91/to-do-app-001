@@ -1,0 +1,6 @@
+Next Steps from here:
+
+1.Remove the default items that are hardcoded in the program
+2.Later on include authentication
+3.see if it can handle tables or spreadsheet
+4.how to launch it thru a click one click launch
