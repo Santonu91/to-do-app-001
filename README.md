@@ -103,3 +103,6 @@ Import replaces the destination browser's current task state.
 - `python -m http.server 8000` and Live Server serve only the static browser files.
 - `npm start` runs `server.js`, which serves the application and provides automatic LAN synchronization.
 - Browser storage remains a local fallback. The LAN server is the shared source while it is running.
+
+## Final run command 
+- `python server.py`
